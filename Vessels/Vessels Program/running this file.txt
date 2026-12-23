@@ -1,0 +1,9 @@
+
+
+.\.venv\Scripts\Activate.ps1
+
+
+py -m scripts.export_website_samples --input "C:\Users\Leviathan\Desktop\College Research\Programs\InputFolder" --out "C:\Users\Leviathan\Desktop\College Research\Programs\OutputFolder"
+
+
+// py -m scripts.evaluate_overlay

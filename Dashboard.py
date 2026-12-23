@@ -38,11 +38,9 @@ output_queue = queue.Queue()
 # ============================================================
 
 programs = {
-    "Random Bullshit Go": {
-        "type": "python",
-        "path": Path(
-            r"C:\Users\VLWeg\Desktop\Research\randombullshitgo\main.py"
-        ),
+    "Vessels Mask Prediction": {
+        "type": "exe",
+        "path": Path("Vessels/") / "Vessels.exe",
     },
 
     "Vignetting Prediction": {
@@ -242,8 +240,9 @@ def run_script():
 
         command = [
             str(program_path),
+            "--input",
             folder_path,
-            "--out",
+            "--output",
             destination_path,
         ]
 

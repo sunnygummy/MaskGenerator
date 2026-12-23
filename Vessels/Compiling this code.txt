@@ -1,0 +1,8 @@
+Open the terminal in this folder and run:
+pyinstaller '.\Vessels Program\Vessels.spec'
+
+Enter 'dist' and move vessels.exe and _internal to the outside.
+
+also copy the models folder to the outside.
+
+You can now delete 'dist', 'build', and 'vessels program'
